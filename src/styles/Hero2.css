@@ -1,0 +1,24 @@
+.hero2 {
+  min-height: 100vh;
+  position: relative;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18vmax, 1fr));
+  place-items: center;
+  padding: 2vmax;
+  gap: 2vmax;
+
+  .am-card {
+    position: relative;
+
+    img {
+      width: 70%;
+      height: 70%;
+      object-fit: cover;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+}
